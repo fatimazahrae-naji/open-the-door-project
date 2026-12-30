@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+*.log
+
+# python (the AI server/tools)
+ai/.venv/
+__pycache__/
+*.pyc
+
+# render artifacts (generated from the .md guides) — but keep hand-written pages
+docs/*.html
+!docs/model.html
